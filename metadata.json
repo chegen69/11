@@ -1,0 +1,8 @@
+{
+  "name": "آمُوزا — بازی کلمه‌سازی فارسی",
+  "description": "بازی حدس کلمه و جدول متقاطع فارسی با ۵۰۰۰ مرحله، واژه‌نامه ۳۲۱۹ لغت، فرهنگ معانی و ذخیره آفلاین.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
