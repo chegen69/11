@@ -98,7 +98,6 @@ export default function App() {
   const [coinBursts, setCoinBursts] = useState<CoinBurstRequest[]>([]);
   const [coinPulseTick, setCoinPulseTick] = useState(0);
   const [selectedAnswerIdx, setSelectedAnswerIdx] = useState<number | null>(null);
-  const [selectedAnswerIdx, setSelectedAnswerIdx] = useState<number | null>(null);
 
   const autostartDoneRef = useRef(false);
   const coinBurstIdRef = useRef(1);
