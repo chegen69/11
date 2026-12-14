@@ -43,7 +43,6 @@ export const DEFAULT_AUDIO: AudioSettings = {
   sfxVolume: 0.7,
   sfxPitch: 1.0,
   hapticsEnabled: true,
-  boardMode: 'ROWS',
 };
 
 function safeInt(value: unknown, fallback: number, min: number, max: number): number {
@@ -161,7 +160,6 @@ export function loadAudioSettings(): AudioSettings {
       sfxVolume: Number.isFinite(sfxVol) ? Math.max(0, Math.min(1, sfxVol)) : DEFAULT_AUDIO.sfxVolume,
       sfxPitch: Number.isFinite(sfxPitch) ? Math.max(0.7, Math.min(1.4, sfxPitch)) : DEFAULT_AUDIO.sfxPitch,
       hapticsEnabled: parsed.hapticsEnabled !== undefined ? Boolean(parsed.hapticsEnabled) : DEFAULT_AUDIO.hapticsEnabled,
-      boardMode: 'ROWS',
     };
   } catch {
     return { ...DEFAULT_AUDIO };
