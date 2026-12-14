@@ -73,7 +73,6 @@ export interface MeaningsJsonBundle {
   proverbs: DailyProverb[];
 }
 
-export type BoardDisplayMode = 'CROSSWORD' | 'ROWS';
 export type HintKind = 'letter' | 'shuffle' | 'word';
 
 export const HINT_COSTS: Readonly<Record<HintKind, number>> = Object.freeze({
@@ -104,7 +103,6 @@ export interface AudioSettings {
   sfxVolume: number;
   sfxPitch: number;
   hapticsEnabled: boolean;
-  boardMode: BoardDisplayMode;
 }
 
 export interface DailyQuestSnapshot {

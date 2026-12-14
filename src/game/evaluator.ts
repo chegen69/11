@@ -1,5 +1,5 @@
 import { canFormWord, normalizePersian, splitPersianLetters } from './persian';
-import { BoardDisplayMode, ActivePuzzleState, ECONOMY, LevelDefinition, LexiconEntry } from './types';
+import { ActivePuzzleState, ECONOMY, LevelDefinition, LexiconEntry } from './types';
 
 export type WordCheckOutcome =
   | { type: 'answer'; word: string; answerIndex: number }
@@ -58,7 +58,6 @@ export function pickSmartLetterHint(
   foundAnswers: string[],
   revealedLetters: Record<number, number[]>,
   rng: () => number = Math.random,
-  _boardMode: BoardDisplayMode = 'ROWS',
   preferredAnswerIndex: number | null = null,
 ): LetterHintSelection | null {
   const foundNorms = new Set(foundAnswers.map((w) => normalizePersian(w)));
