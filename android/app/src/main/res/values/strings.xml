@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">عاموزا</string>
+    <string name="title_activity_main">عاموزا</string>
+    <string name="package_name">ir.aamoza.wordgame</string>
+    <string name="custom_url_scheme">ir.aamoza.wordgame</string>
+    <!--
+      Ad network keys (never shown in the game UI).
+      Tapsell Plus keys from the developer's own panel (set 2026-12-14).
+      Revenue goes to the developer's Tapsell account.
+      See docs/RELEASE-APK-GUIDE.md section 5.
+    -->
+    <string name="aamoza_ad_network_key">bhcnietoggiogcmdtfbinleflqjmfmaksmjqnpntkekmrqtkgejrtjbtlmkdtgtlamqikf</string>
+    <string name="aamoza_rewarded_zone">6b1bde4eda8c833898316d03</string>
+</resources>
