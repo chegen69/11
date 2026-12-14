@@ -1,7 +1,6 @@
 import { useMemo } from 'react';
 import { Check } from 'lucide-react';
 import { normalizePersian, splitPersianLetters, toPersianDigits } from '../game/persian';
-import { BoardDisplayMode } from '../game/types';
 
 interface AnswerBoardProps {
   answers: string[];
@@ -9,7 +8,6 @@ interface AnswerBoardProps {
   revealedLetters: Record<number, number[]>;
   shakeWrong: boolean;
   lastSolvedWord?: string | null;
-  boardMode?: BoardDisplayMode;
   selectedAnswerIdx?: number | null;
   onSelectAnswerIndex?: (answerIdx: number | null) => void;
   onInspectMeaning: (word: string) => void;
@@ -162,16 +160,12 @@ export function AnswerBoard({
                 })}
               </div>
 
-              {/* Subtle status / letter-length cue (unboxed typography) */}
+              {/* Status cue: check mark only (letter-count label removed by user request) */}
               <span
-                className={`${isTwoColMobile ? 'hidden sm:inline' : 'inline'} text-[10px] font-bold tabular-nums shrink-0 min-w-[26px] text-left ${
-                  isSolved ? 'text-[#1AB6AD]' : 'text-[#89AFA5]'
-                }`}
+                className={`${isTwoColMobile ? 'hidden sm:inline' : 'inline'} min-w-[26px] text-left shrink-0`}
               >
-                {isSolved ? (
+                {isSolved && (
                   <Check className="w-3.5 h-3.5 inline text-[#F5C451]" aria-hidden="true" />
-                ) : (
-                  `${toPersianDigits(letters.length)}ح`
                 )}
               </span>
             </button>
