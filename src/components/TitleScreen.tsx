@@ -1,4 +1,4 @@
-import { BookOpen, Calendar, Coins, Compass, Gift, Map as MapIcon, Play, Settings, User } from 'lucide-react';
+import { Calendar, Coins, Compass, Gift, Map as MapIcon, Play, Settings, User } from 'lucide-react';
 import { toPersianDigits } from '../game/persian';
 import { PlayerProgress } from '../game/types';
 import { AamozaCrest, CoinEmblem } from './Icons';
@@ -55,7 +55,7 @@ export function TitleScreen({
       />
 
       {/* Minimal Top Bar: Player Coins + Utility Icons */}
-      <div className="relative z-10 flex items-center justify-between px-4 sm:px-8 pt-4 sm:pt-6">
+      <div className="relative z-10 flex items-center justify-between px-4 sm:px-8 native-safe-top pt-3 sm:pt-4">
         <button
           type="button"
           onClick={onOpenShop}
@@ -97,7 +97,7 @@ export function TitleScreen({
           <div className="relative flex items-center justify-center">
             <img
               src="/game-assets/images/hero_elder_and_cat.jpg"
-              alt="حکیم و گربه بازی آمُوزا"
+              alt="حکیم و گربه بازی عاموزا"
               className="w-28 h-28 sm:w-32 sm:h-32 rounded-3xl object-cover border-2 border-[#F5C451]/70 shadow-2xl"
             />
             <div className="absolute -bottom-3 -left-3">
@@ -106,7 +106,7 @@ export function TitleScreen({
           </div>
 
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-[#FBF4E4] hud-text-stroke mt-2">
-            آمُوزا
+            عاموزا
           </h1>
           <p className="text-sm sm:text-base text-[#BDD3CC] max-w-md leading-relaxed">
             سفر واژه‌ها در {toPersianDigits(totalLevels)} مرحله فارسی — ساخت کلمه، واژه‌چین جذاب و فرهنگ معانی اصیل
@@ -199,22 +199,6 @@ export function TitleScreen({
           </div>
         </div>
       </main>
-
-      {/* Borderless Control Hint Strip */}
-      <footer className="relative z-10 pb-4 px-4 text-center">
-        <p className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-[#9BB7AE]">
-          <span className="inline-flex items-center gap-1">
-            <BookOpen className="w-3.5 h-3.5 text-[#1AB6AD]" />
-            <span>{toPersianDigits(wordCount)} واژه و {toPersianDigits(meaningCount)} معنی</span>
-          </span>
-          <span>·</span>
-          <span>کشیدن یا کلیک حروف</span>
-          <span>·</span>
-          <span>برزدن رایگان</span>
-          <span>·</span>
-          <span>ذخیره آفلاین</span>
-        </p>
-      </footer>
     </div>
   );
 }
